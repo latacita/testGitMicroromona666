@@ -19,3 +19,11 @@
 (12)	git checkout master
 (13)	git merge RamaA				FastForward
 (14)	git merge RamaB				Conflictos en Bitacora y Direccion
+(15)	git commit -m "Subir cambios a Master (15)"
+(16 y 17)	git checkout -b RamaC
+(18)	
+(19)	git push -u origin RamaD
+(20)	crear calificacion
+(21)	git commit -m "subir calificacion"
+(22)	git checkout RamaC
+(23)	git commit -m "subir todo en C"
