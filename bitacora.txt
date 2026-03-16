@@ -9,4 +9,4 @@
 (01)	git clone https://github.com/latacita/testGitMicroromona666.git .
 (09)	git checkout RamaB	
 (10)	editar direccion
-(11)
+(11)	git commit -m "Actualizacion Direccion en B"
