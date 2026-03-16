@@ -24,4 +24,6 @@
 (18)	
 (19)	git push -u origin RamaD
 (20)	crear calificacion
-(21)	
+(21)	git commit -m "subir calificacion"
+(22)	git checkout RamaC
+(23)	git commit -m "subir todo en C"
