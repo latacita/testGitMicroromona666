@@ -13,3 +13,9 @@
 (06)	git checkout RamaA
 (07)	Creado el fichero direccion.txt
 (08)	git commit -m "Actualizacion direccion"
+(09)	git checkout RamaB	
+(10)	editar direccion
+(11)	git commit -m "Actualizacion Direccion en B"
+(12)	git checkout master
+(13)	git merge RamaA				FastForward
+(14)	git merge RamaB				Conflictos en Bitacora y Direccion
