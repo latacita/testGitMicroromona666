@@ -7,4 +7,9 @@
  Paso   Acción                       Notas
 ====== ============================ ================================
 (01)	git clone https://github.com/latacita/testGitMicroromona666.git .
-(02)
+(03)	git commit -m "Actualizacion bitacora"
+(04)  	git branch RamaA
+(05)	git branch RamaB
+(06)	git checkout RamaA
+(07)	Creado el fichero direccion.txt
+(08)	git commit -m "Actualizacion direccion"
