@@ -27,3 +27,7 @@
 (21)	git commit -m "subir calificacion"
 (22)	git checkout RamaC
 (23)	git commit -m "subir todo en C"
+(26)	git merge RamaD --> FastForward
+(27)	git merge RamaC --> ORT strategy
+(28)	git tag "conseguido"
+(29)	
