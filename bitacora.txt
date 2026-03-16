@@ -7,4 +7,6 @@
  Paso   Acción                       Notas
 ====== ============================ ================================
 (01)	git clone https://github.com/latacita/testGitMicroromona666.git .
-(02)
+(09)	git checkout RamaB	
+(10)	editar direccion
+(11)
